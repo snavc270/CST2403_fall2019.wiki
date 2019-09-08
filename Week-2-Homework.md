@@ -4,3 +4,4 @@
 
 [Samuel Hossain] (https://gist.github.com/samtech36/4158bf3536493d1e61cae48d0cfea63d)
 [Samuel Hossain] (Chapter 2 Exercises) (https://docs.google.com/document/d/1qUOZy87zFoQQX-5EZMYjqwBc0fAUk0PYsUbRSMUoy70/edit?usp=sharing)
+[Frederick Tetteh](https://gist.github.com/just-kwesi/5c2b92da1249db9bb972017a2b84df1c)
