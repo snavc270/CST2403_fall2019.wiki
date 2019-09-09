@@ -1,6 +1,33 @@
 Welcome to the CST2403_fall2019 wiki!
 
-[Your name](link to your gist hw page)
+[junhui Yang](https://gist.github.com/junhuiyang84/6e237d46c4bfd000af067c3cc5d620cb)
 
-[Frederick Tetteh](https://gist.github.com/just-kwesi/5c2b92da1249db9bb972017a2b84df1c)
+#week 2
+2.13
+Which of the following statements contain 
+variables whose values are replaced?
+answer is a and b
+2.14 
+Given the algebraic equation y=ax3+7, which of the following, if any, are correct C++
+statements for this equation?
+answer is a, d and, e
+2.21 
+(Displaying Shapes with Asterisks) Write a program
+that prints a box, an oval, an arrow and a diamond as follows:
+int main()
+(
+cout<<"********      *****        *        *" <<endl;
+cout<<"*      *    *       *     ***     *   *"<<endl;
+cout<<"*      *   *         *   *****   *     *"<<endl;
+cout<<"*      *   *         *     *     *     *"<<endl;
+cout<<"*      *    *       *      *      *   *"<<endl;
+cout<<"********      *****        *        *"<<endl;
+
+cout<<""<<endl;
+cout<<""<<endl;
+
+return 0;
+)
+
+
 
