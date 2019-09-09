@@ -10,3 +10,5 @@
 [Steven Bachoo] (https://docs.google.com/document/d/1xxlCCZyV4iG5x9ypE9K1u-fKM3EI0DngqsDJEIdcOCc/edit) 
 
 [Steven Bachoo] (https://gist.github.com/Bachoo-66/01ab2a3c4cb42b8649f992fda180fae4) 
+
+[Kwok Ben Mak] (https://gist.github.com/kwokmak/8b939c78d8812dd54b7e4738856140bb)
