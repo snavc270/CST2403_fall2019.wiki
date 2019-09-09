@@ -13,4 +13,4 @@
 
 [Kwok Ben Mak] (https://gist.github.com/kwokmak/8b939c78d8812dd54b7e4738856140bb)
 
-[Karen Navarro] (https://gist.github.com/just-kwesi/5c2b92da1249db9bb972017a2b84df1c)
+[Karen Navarro] (https://gist.github.com/karennavarro19/86e05cee1d18eef1c11c6bf277ce885f)
