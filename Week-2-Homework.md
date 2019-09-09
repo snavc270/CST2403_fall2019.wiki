@@ -7,4 +7,4 @@
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/5c2b92da1249db9bb972017a2b84df1c)
 
-[Steven Bachoo} (https://gist.github.com/Bachoo-66/01ab2a3c4cb42b8649f992fda180fae4) 
+[Steven Bachoo] (https://gist.github.com/Bachoo-66/01ab2a3c4cb42b8649f992fda180fae4) 
