@@ -1,8 +1,9 @@
 Welcome to the CST2403_fall2019 wiki!
+##week 2
+[junhui Yang][homework](https://gist.github.com/junhuiyang84/6e237d46c4bfd000af067c3cc5d620cb)
 
-[junhui Yang](https://gist.github.com/junhuiyang84/6e237d46c4bfd000af067c3cc5d620cb)
-
-#week 2
+chapher 2
+exesices
 2.13
 Which of the following statements contain 
 variables whose values are replaced?
