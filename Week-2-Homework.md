@@ -12,3 +12,5 @@
 [Steven Bachoo] (https://gist.github.com/Bachoo-66/01ab2a3c4cb42b8649f992fda180fae4) 
 
 [Kwok Ben Mak] (https://gist.github.com/kwokmak/8b939c78d8812dd54b7e4738856140bb)
+
+[Karen Navarro] (https://gist.github.com/just-kwesi/5c2b92da1249db9bb972017a2b84df1c)
