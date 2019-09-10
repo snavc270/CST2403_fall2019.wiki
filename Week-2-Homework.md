@@ -28,3 +28,5 @@
 [Joseph Feliciano] (https://docs.google.com/document/d/1x2IDXvOfI-qGyfYAehU_73E3ZOzi5La1r5seoN7W8Gw/edit)
 
 [Albert Peralta] (https://gist.github.com/albertscool/e559e0d8cf059050d6b2fd90b2cb9519)
+
+[Kael Krummenauer(https://gist.github.com/Kaelkrum/5c004093396d5734843b82aed7f1f29e)
