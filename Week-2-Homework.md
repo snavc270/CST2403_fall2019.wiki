@@ -1,5 +1,5 @@
 # Post a link to your week 2 homework 
-
+[Suleyman Turac](https://gist.github.com/suleymanturac/912090dd6d647309b7b89ffc2f03d9a0)
 [Parikshit Thapa]
  (https://docs.google.com/document/d/1SXm-GW4QbDxl451v4r__SlhQnOo7SYk_wPMPs7ga4g0/edit)
  (https://gist.github.com/Parikshit19/350025a30d24b9ff72b28b98bf8214f9)
