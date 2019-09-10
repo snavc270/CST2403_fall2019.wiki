@@ -5,3 +5,5 @@ Post links to your week 3 homework here!
 [Karen Navarro](https://gist.github.com/karennavarro19/8aeabbece67cb0d99513e49427efc274)
 
 [Juan Estrella] (https://gist.github.com/JunzyStarz/296187bced84e11368c4f410178780aa)
+
+[Arifa Hack](https://gist.github.com/arifa21/334263e618405bc9d4f73cfd92ce31ff)
