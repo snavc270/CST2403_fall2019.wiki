@@ -29,4 +29,4 @@
 
 [Albert Peralta] (https://gist.github.com/albertscool/e559e0d8cf059050d6b2fd90b2cb9519)
 
-[Kael Krummenauer(https://gist.github.com/Kaelkrum/5c004093396d5734843b82aed7f1f29e)
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/5c004093396d5734843b82aed7f1f29e)
