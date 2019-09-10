@@ -16,3 +16,5 @@
 [Karen Navarro] (https://gist.github.com/karennavarro19/86e05cee1d18eef1c11c6bf277ce885f)
 
 [Joseph Feliciano] (https://docs.google.com/document/d/1x2IDXvOfI-qGyfYAehU_73E3ZOzi5La1r5seoN7W8Gw/edit)
+
+[Albert Peralta] (https://gist.github.com/albertscool/e559e0d8cf059050d6b2fd90b2cb9519)
