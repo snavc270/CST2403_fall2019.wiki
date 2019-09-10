@@ -14,3 +14,5 @@
 [Kwok Ben Mak] (https://gist.github.com/kwokmak/8b939c78d8812dd54b7e4738856140bb)
 
 [Karen Navarro] (https://gist.github.com/karennavarro19/86e05cee1d18eef1c11c6bf277ce885f)
+
+[Joseph Feliciano] (https://docs.google.com/document/d/1x2IDXvOfI-qGyfYAehU_73E3ZOzi5La1r5seoN7W8Gw/edit)
