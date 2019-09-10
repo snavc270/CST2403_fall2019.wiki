@@ -1,5 +1,10 @@
 # Post a link to your week 2 homework 
 
+[Parikshit Thapa](https://gist.github.com/Parikshit19/350025a30d24b9ff72b28b98bf8214f9)
+ (https://gist.github.com/Parikshit19/397315606a932a71e34dda539c799251)
+ (https://gist.github.com/Parikshit19/8d239c7acab1ac5e75c53e15c826c7b5)
+ (https://docs.google.com/document/d/1SXm-GW4QbDxl451v4r__SlhQnOo7SYk_wPMPs7ga4g0/edit)
+
 [Ivan Boamah](https://gist.github.com/Ivanboamah/76a9b830f082db5be201496b59230e62) 
 
 [Gregorio Rios](https://drive.google.com/file/d/1jgv6cT5iGzG7qtBvq8k83aQcJbufu49b/view?usp=sharing)
