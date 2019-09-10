@@ -30,3 +30,9 @@
 [Albert Peralta] (https://gist.github.com/albertscool/e559e0d8cf059050d6b2fd90b2cb9519)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/5c004093396d5734843b82aed7f1f29e)
+
+[junhui Yang][homework](https://gist.github.com/junhuiyang84/6e237d46c4bfd000af067c3cc5d620cb)
+
+[Juan Estrella] (https://gist.github.com/JunzyStarz/ec7ca38ae64e69d38e56271d8d267f10)
+
+[Carlos Aguayza] (https://gist.github.com/supersajjin/1370d06765131aa859b835352c3909fe)
