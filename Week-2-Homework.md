@@ -13,8 +13,10 @@
 [Gregorio Rios](https://drive.google.com/file/d/1jgv6cT5iGzG7qtBvq8k83aQcJbufu49b/view?usp=sharing)
 (https://gist.github.com/gregoriorios/fc7c3fd21fe2621f244989916d86f5d4)
 
-[Samuel Hossain] (https://gist.github.com/samtech36/4158bf3536493d1e61cae48d0cfea63d)
-[Samuel Hossain] (Chapter 2 Exercises) (https://docs.google.com/document/d/1qUOZy87zFoQQX-5EZMYjqwBc0fAUk0PYsUbRSMUoy70/edit?usp=sharing)
+[Samuel Hossain] (Calculator) (https://gist.github.com/samtech36/4158bf3536493d1e61cae48d0cfea63d)
+(Chapter 2 Exercises) (https://docs.google.com/document/d/1qUOZy87zFoQQX-5EZMYjqwBc0fAUk0PYsUbRSMUoy70/edit?usp=sharing)
+(Exercise 2.21) (https://gist.github.com/samtech36/bd0dece835f4d675b8b6d31b055f1020#file-week2hw-exercise-2-21)
+(Exercise 2.30) (https://gist.github.com/samtech36/7ff6d58f973183d96c4eea4dfd523e2f#file-week2hw-exercise-2-30)
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/5c2b92da1249db9bb972017a2b84df1c)
 
