@@ -9,10 +9,10 @@ Post links to your week 3 homework here!
 
 [Arifa Hack](https://gist.github.com/arifa21/334263e618405bc9d4f73cfd92ce31ff)
 
-[Steven Bachoo] (https://gist.github.com/Bachoo-66/dbe173f539d5943691841f2dde9c9200) 
+[Steven Bachoo](https://gist.github.com/Bachoo-66/dbe173f539d5943691841f2dde9c9200) 
 
-[Isaias Villa] (https://github.com/izzy-frizzy/your-age)
+[Isaias Villa](https://github.com/izzy-frizzy/your-age)
 
-[Gregorio Rios] (https://gist.github.com/gregoriorios/b5ffbcefb35a9575dc0d87a4620b934c)
+[Gregorio Rios](https://gist.github.com/gregoriorios/b5ffbcefb35a9575dc0d87a4620b934c)
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/23d6555cac30b93d701e04fc74335e3a)
