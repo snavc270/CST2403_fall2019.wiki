@@ -8,6 +8,8 @@ Post links to your week 3 homework here!
 
 [Juan Estrella](https://gist.github.com/JunzyStarz/296187bced84e11368c4f410178780aa)
 
+[Julio Dominguez](https://gist.github.com/ObeyJJ/83c47447c37121f12fd973b0d588aa84)
+
 [Arifa Hack](https://gist.github.com/arifa21/334263e618405bc9d4f73cfd92ce31ff)
 
 [Steven Bachoo](https://gist.github.com/Bachoo-66/dbe173f539d5943691841f2dde9c9200) 
