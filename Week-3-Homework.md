@@ -19,3 +19,5 @@ Post links to your week 3 homework here!
 [Gregorio Rios](https://gist.github.com/gregoriorios/b5ffbcefb35a9575dc0d87a4620b934c)
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/23d6555cac30b93d701e04fc74335e3a)
+
+[Samuel Hossain] (https://gist.github.com/samtech36/220b51e6d9c2a157c21020e657d84308)
