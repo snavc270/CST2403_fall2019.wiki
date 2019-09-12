@@ -20,4 +20,4 @@ Post links to your week 3 homework here!
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/23d6555cac30b93d701e04fc74335e3a)
 
-[Samuel Hossain] (https://gist.github.com/samtech36/220b51e6d9c2a157c21020e657d84308)
+[Samuel Hossain](https://gist.github.com/samtech36/220b51e6d9c2a157c21020e657d84308)
