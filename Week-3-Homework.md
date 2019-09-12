@@ -1,4 +1,5 @@
 Post links to your week 3 homework here!
+[Parikshit Thapa]    (https://gist.github.com/Parikshit19/4b180881de3041e35bf81d98de83d068)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/2cfcd3740ab318d0a9a8bcea564682f8)
 
