@@ -1,4 +1,9 @@
-# Post a link to your week 2 homework 
+# Post a link to your week 2 homework
+
+[Xiaoqing Wu]
+Answer: 2.13 is A and B. 2.14 is A, D, and E.
+(https://gist.github.com/xiaoqing000/8d20dfaa154ab1e16180ef61aa7152b9)
+ 
 [Suleyman Turac](https://gist.github.com/suleymanturac/912090dd6d647309b7b89ffc2f03d9a0)
 
 [Parikshit Thapa]
