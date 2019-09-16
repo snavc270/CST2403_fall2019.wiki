@@ -16,6 +16,9 @@ Post links to your week 3 homework here!
 
 [Steven Bachoo](https://gist.github.com/Bachoo-66/dbe173f539d5943691841f2dde9c9200) 
 
+[Ivan Boamah](https://gist.github.com/Ivanboamah/dc657620ac35981018769c3705f1a85c)
+
+
 [Isaias Villa](https://github.com/izzy-frizzy/your-age)
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/b5ffbcefb35a9575dc0d87a4620b934c)
