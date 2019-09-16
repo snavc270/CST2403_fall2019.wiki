@@ -28,3 +28,5 @@ Post links to your week 3 homework here!
 [Samuel Hossain](https://gist.github.com/samtech36/220b51e6d9c2a157c21020e657d84308)
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/3ec75d829b31032a83c10c0345192590)
+
+[Joseph Feliciano] (https://docs.google.com/document/d/1GYK6o1vrEAsRCk0T8ukizu7ZkfCNpkYoqypMjH0b12c/edit)
