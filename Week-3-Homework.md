@@ -9,6 +9,7 @@ Post links to your week 3 homework here!
 [Karen Navarro](https://gist.github.com/karennavarro19/8aeabbece67cb0d99513e49427efc274)
 
 [Juan Estrella](https://gist.github.com/JunzyStarz/296187bced84e11368c4f410178780aa)
+[Juan Estrella](https://gist.github.com/JunzyStarz/ae7e1e1d16ba48d24044c785785e1d47)
 
 [Julio Dominguez](https://gist.github.com/ObeyJJ/83c47447c37121f12fd973b0d588aa84)
 
