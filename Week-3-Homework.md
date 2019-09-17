@@ -32,3 +32,5 @@ Post links to your week 3 homework here!
 [Joseph Feliciano](https://docs.google.com/document/d/1GYK6o1vrEAsRCk0T8ukizu7ZkfCNpkYoqypMjH0b12c/edit)
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/538b7adb889353bc17d6eb5d747a9c7f)
+
+[Xiaoqing Wu](https://gist.github.com/xiaoqing000/0e276a018b12a868d42242afb23477a1)
