@@ -29,6 +29,6 @@ Post links to your week 3 homework here!
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/3ec75d829b31032a83c10c0345192590)
 
-[Joseph Feliciano] (https://docs.google.com/document/d/1GYK6o1vrEAsRCk0T8ukizu7ZkfCNpkYoqypMjH0b12c/edit)
+[Joseph Feliciano](https://docs.google.com/document/d/1GYK6o1vrEAsRCk0T8ukizu7ZkfCNpkYoqypMjH0b12c/edit)
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/538b7adb889353bc17d6eb5d747a9c7f)
