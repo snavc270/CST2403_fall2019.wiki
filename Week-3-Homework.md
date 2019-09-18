@@ -28,6 +28,13 @@ Post links to your week 3 homework here!
 [Frederick Tetteh](https://gist.github.com/just-kwesi/23d6555cac30b93d701e04fc74335e3a)
 
 [Samuel Hossain](https://gist.github.com/samtech36/220b51e6d9c2a157c21020e657d84308)
+                (https://gist.github.com/samtech36/d63e530264145610675f3037e4232f84)
+                (https://gist.github.com/samtech36/69aa77d029a772c2beac8f4ac218b9f2)
+                (https://gist.github.com/samtech36/d0508d2d9df657bfaac96d477ec088c3)
+                (https://gist.github.com/samtech36/49ebd96790e4d0be3f22236199ea77b8)
+                (https://gist.github.com/samtech36/ff18f535db4b40346bbb3dec9ffe5d7b)
+                (https://gist.github.com/samtech36/8126618311510835d1e0529ef8cc4781)
+
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/3ec75d829b31032a83c10c0345192590)
 
