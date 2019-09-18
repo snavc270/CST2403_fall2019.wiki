@@ -23,7 +23,7 @@ Post links to your week 3 homework here!
 [Isaias Villa](https://github.com/izzy-frizzy/your-age)
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/b5ffbcefb35a9575dc0d87a4620b934c) 
-               (https://gist.github.com/gregoriorios/6ff8a5cbe14cde18eed69234562961ef)
+              
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/23d6555cac30b93d701e04fc74335e3a)
 
