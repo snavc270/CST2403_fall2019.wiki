@@ -12,3 +12,5 @@ Post a link to your menu assignment here!
 [Carlos Aguayza](https://gist.github.com/supersajjin/26265ce00958c33bad6093bec1cc2a64)
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/f016f433caa812b4aeb11f2d888a6db2)
+
+[Frederick Tetteh](https://gist.github.com/just-kwesi/dfaf8b3a19c758cf6e4538c1c2369937)
