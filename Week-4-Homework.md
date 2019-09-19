@@ -6,3 +6,5 @@ Post a link to your menu assignment here!
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/a116b8a296fb21eb7999b2f7ea57f1e8) [2](https://gist.github.com/Kaelkrum/384d2a590d2329f4da0b7dbc689664d8)
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/206b4af9ce42eb5f03f7456b04130088)
+
+[Karen Navarro](https://gist.github.com/karennavarro19/da65a31f4c3ef6a192bdc01aef3ac11a)
