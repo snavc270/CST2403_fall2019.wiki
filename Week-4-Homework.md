@@ -3,6 +3,6 @@ Post a link to your menu assignment here!
 
 [Steven Bachoo](https://gist.github.com/Bachoo-66/5674660d11372d169a9303df59e4e66c)
 
-[Kael Krummenauer](https://gist.github.com/Kaelkrum/a116b8a296fb21eb7999b2f7ea57f1e8)
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/a116b8a296fb21eb7999b2f7ea57f1e8) [2](https://gist.github.com/Kaelkrum/384d2a590d2329f4da0b7dbc689664d8)
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/206b4af9ce42eb5f03f7456b04130088)
