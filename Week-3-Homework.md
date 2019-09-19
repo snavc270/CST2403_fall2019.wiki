@@ -47,3 +47,5 @@ Post links to your week 3 homework here!
 [Steven Bachoo](https://gist.github.com/Bachoo-66/5674660d11372d169a9303df59e4e66c)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/8e50b6ebfd82003dd86e447dc30143ef)
+
+[Dalia Dominguez](https://gist.github.com/DaliaDom/d44dd24a4314f205e0c14504058372b1)
