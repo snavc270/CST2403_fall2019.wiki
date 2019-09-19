@@ -1,7 +1,7 @@
 Post a link to your menu assignment here! 
 
 
-[Steven Bachoo] (https://gist.github.com/Bachoo-66/5674660d11372d169a9303df59e4e66c)
+[Steven Bachoo](https://gist.github.com/Bachoo-66/5674660d11372d169a9303df59e4e66c)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/a116b8a296fb21eb7999b2f7ea57f1e8)
 
