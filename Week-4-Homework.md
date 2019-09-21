@@ -18,4 +18,4 @@ Post a link to your menu assignment here!
 
 [Isaias Villa](https://github.com/izzy-frizzy/burgers/blob/master/burgers.cpp)
 
-[Gregorio Rios] (https://gist.github.com/gregoriorios/8ff09fd819869a6f0f5ee197239b162d)
+[Gregorio Rios](https://gist.github.com/gregoriorios/8ff09fd819869a6f0f5ee197239b162d)
