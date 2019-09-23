@@ -1,1 +1,3 @@
 5.12, 5.15, 5.28, 5.37 in your textbook 
+
+[Steven Bachoo](https://gist.github.com/Bachoo-66/aea4199850b2ef32b822486f1f3f0b4d)
