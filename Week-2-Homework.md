@@ -52,4 +52,4 @@ Answer: 2.13 is A and B. 2.14 is A, D, and E.
 
 [Sifat Razwan](https://gist.github.com/sifatrazwan/7e21de9ca863a4b20f410933d5ce2cdc)
 
-[Inderpreet Singh] (https://gist.github.com/Inder3428/16c2707d9516706741e38700f080f762)(https://gist.github.com/Inder3428/8efbc60078896df10ebe038ada672581)
+[Inderpreet Singh] (https://gist.github.com/Inder3428/16c2707d9516706741e38700f080f762)
