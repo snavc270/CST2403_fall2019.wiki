@@ -25,3 +25,5 @@ Post a link to your menu assignment here!
 [Ivan Boamah](https://gist.github.com/Ivanboamah/7444a148d0339971cf15f236413710c8)
 
 [Arifa Hack](https://gist.github.com/arifa21/be9efe3ab1b474451996b7c4683af2b9)
+
+[Samuel Hossain] (https://gist.github.com/samtech36/ff18f535db4b40346bbb3dec9ffe5d7b)
