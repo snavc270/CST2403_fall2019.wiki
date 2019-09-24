@@ -32,7 +32,6 @@ Post links to your week 3 homework here!
                 (https://gist.github.com/samtech36/69aa77d029a772c2beac8f4ac218b9f2)
                 (https://gist.github.com/samtech36/d0508d2d9df657bfaac96d477ec088c3)
                 (https://gist.github.com/samtech36/49ebd96790e4d0be3f22236199ea77b8)
-                (https://gist.github.com/samtech36/ff18f535db4b40346bbb3dec9ffe5d7b)
                 (https://gist.github.com/samtech36/8126618311510835d1e0529ef8cc4781)
 
 
