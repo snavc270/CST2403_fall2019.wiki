@@ -7,3 +7,8 @@
 [Karen Navarro](https://gist.github.com/karennavarro19/c6de175bc5fe9b6844cd5fd62fb9a860)
 
 [Sifat Razwan](https://gist.github.com/sifatrazwan/2e143722b19a8b0d4cb09fe9a598231f)
+
+[Samuel Hossain](https://gist.github.com/samtech36/71697c1b083291813feff6944d17bc3e)
+[Samuel Hossain](https://gist.github.com/samtech36/3c579cd94775aeb150a07d3188997697)
+[Samuel Hossain](https://gist.github.com/samtech36/b4fcad5a58ef29dcc73323b1500e7895)
+[Samuel Hossain](https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03f)
