@@ -8,7 +8,7 @@
 
 [Sifat Razwan](https://gist.github.com/sifatrazwan/2e143722b19a8b0d4cb09fe9a598231f)
 
-[Samuel Hossain](https://gist.github.com/samtech36/71697c1b083291813feff6944d17bc3e)
-[Samuel Hossain](https://gist.github.com/samtech36/3c579cd94775aeb150a07d3188997697)
-[Samuel Hossain](https://gist.github.com/samtech36/b4fcad5a58ef29dcc73323b1500e7895)
-[Samuel Hossain](https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03f)
+[Samuel Hossain] Exercise 5.12 (https://gist.github.com/samtech36/71697c1b083291813feff6944d17bc3e)
+Exercise 5.15 (https://gist.github.com/samtech36/3c579cd94775aeb150a07d3188997697)
+Exercise 5.28 (https://gist.github.com/samtech36/b4fcad5a58ef29dcc73323b1500e7895)
+Exercise 5.37 (https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03f)
