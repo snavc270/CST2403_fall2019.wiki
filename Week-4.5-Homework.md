@@ -12,3 +12,5 @@
 Exercise 5.15 (https://gist.github.com/samtech36/3c579cd94775aeb150a07d3188997697)
 Exercise 5.28 (https://gist.github.com/samtech36/b4fcad5a58ef29dcc73323b1500e7895)
 Exercise 5.37 (https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03f)
+
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/4221d4281b082d71126bb38626ad480c)
