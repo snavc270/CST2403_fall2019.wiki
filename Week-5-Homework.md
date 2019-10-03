@@ -10,3 +10,4 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Frederick Tetteh](https://gist.github.com/just-kwesi/095e507fe08ca7afc9be40d01f72b60b)
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/ef45f9f2eda3cbc64cb41fca40b2d6f2)
+[Steven Bachoo](https://gist.github.com/Bachoo-66/b1d45d7b3621173ec4ef98c1c119ae23)
