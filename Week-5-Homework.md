@@ -1,2 +1,4 @@
 Read chpt 6.1-6.7 in your textbook 
 Create a text adventure using whatever combination of logic tools we have gone through so far 
+
+[Karen Navarro](https://gist.github.com/karennavarro19/73d0d8596eaa4ad6ed2a0f514fad4488)
