@@ -4,3 +4,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Karen Navarro](https://gist.github.com/karennavarro19/73d0d8596eaa4ad6ed2a0f514fad4488)
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/7241df86c40a31369e7872e072d1e552)
+
+[Junhui Yang](https://gist.github.com/junhuiyang84/32c2f758d7b6f9c88a59c3db5e21befc)
