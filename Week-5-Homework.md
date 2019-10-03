@@ -6,3 +6,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Gregorio Rios](https://gist.github.com/gregoriorios/7241df86c40a31369e7872e072d1e552)
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/32c2f758d7b6f9c88a59c3db5e21befc)
+
+[Frederick Tetteh](https://gist.github.com/just-kwesi/095e507fe08ca7afc9be40d01f72b60b)
