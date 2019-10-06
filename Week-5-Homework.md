@@ -18,3 +18,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Samuel Hossain](https://gist.github.com/samtech36/85b0dfd18feb2b3e7019c2fafc595a6d)
 
 [Juan Estrella](https://gist.github.com/JunzyStarz/e80c0494c2b5835091c0cf75a50a2613)
+
+[Arifa Hack](https://gist.github.com/arifa21/5374b9f4c7485ed88f165f9c3359be43)
