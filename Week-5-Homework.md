@@ -16,4 +16,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/3593852a679936ad4711d0d22ac8a5f8)
 
 [Samuel Hossain](https://gist.github.com/samtech36/85b0dfd18feb2b3e7019c2fafc595a6d)
+
 [Juan Estrella](https://gist.github.com/JunzyStarz/e80c0494c2b5835091c0cf75a50a2613)
