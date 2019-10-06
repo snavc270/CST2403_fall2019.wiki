@@ -14,4 +14,5 @@ Exercise 5.28 (https://gist.github.com/samtech36/b4fcad5a58ef29dcc73323b1500e789
 Exercise 5.37 (https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03f)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/4221d4281b082d71126bb38626ad480c)
-[Juan Estrella]https://gist.github.com/JunzyStarz/76b306529bfcb06b396f8d6d4fc61868
+
+[Juan Estrella] (https://gist.github.com/JunzyStarz/76b306529bfcb06b396f8d6d4fc61868)
