@@ -1,5 +1,7 @@
 Post a link to your menu assignment here! 
 
+[Suleyman Turac](https://gist.github.com/suleymanturac/1b45e68c3edfaaefc78e594d87e52120)
+
 [Xiaoqing Wu](https://gist.github.com/xiaoqing000/e3e94a1ed65024a0d6496b7e6bd27e77)
 
 [Steven Bachoo](https://gist.github.com/Bachoo-66/5674660d11372d169a9303df59e4e66c)
