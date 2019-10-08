@@ -1,5 +1,7 @@
 5.12, 5.15, 5.28, 5.37 in your textbook 
 
+[Xiaoqing Wu](https://gist.github.com/xiaoqing000/e5d3b1251701465324e9c66cc6d5846b)
+
 [Steven Bachoo](https://gist.github.com/Bachoo-66/aea4199850b2ef32b822486f1f3f0b4d)
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/f02c84fbeee5a69c905a29e9df59fd1a)
