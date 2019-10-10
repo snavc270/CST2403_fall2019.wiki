@@ -1,6 +1,5 @@
 5.12, 5.15, 5.28, 5.37 in your textbook 
 
-[Xiaoqing Wu](https://gist.github.com/xiaoqing000/e5d3b1251701465324e9c66cc6d5846b)
 
 [Steven Bachoo](https://gist.github.com/Bachoo-66/aea4199850b2ef32b822486f1f3f0b4d)
 
@@ -24,3 +23,5 @@ Exercise 5.37 (https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03
 [Junhui Yang](https://gist.github.com/junhuiyang84/5648c7f61ef737bc12c456024d7e28bd)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/4bb82844bad896c2ae9ab8a942294225)
+
+[Xiaoqing Wu](https://gist.github.com/xiaoqing000/e5d3b1251701465324e9c66cc6d5846b)
