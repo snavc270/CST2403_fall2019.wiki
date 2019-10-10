@@ -1,0 +1,1 @@
+### Have a midterm project proposal, complete with sketches of what "menu" will look like + pseudocode 
