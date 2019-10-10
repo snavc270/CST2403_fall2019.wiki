@@ -28,3 +28,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Ivan Boamah](https://gist.github.com/Ivanboamah/467ff1a66904480b156f59b857627c1e)
 
 [Xiaoqing Wu](https://gist.github.com/xiaoqing000/a9edd4e7628562ab28dafdd9f6c27970)
+
+[Joseph Feliciano] (https://gist.github.com/josephfeliciano/4b3a7fc23aa4b494eb13b4b0c6e4da27)
