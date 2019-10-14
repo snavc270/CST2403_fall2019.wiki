@@ -34,3 +34,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Joseph Feliciano] (https://gist.github.com/josephfeliciano/4b3a7fc23aa4b494eb13b4b0c6e4da27)
 
 [Isaias Villa](https://github.com/izzy-frizzy/jungle/blob/master/jungle%20adventure.cpp)
+
+[Parikshit Thapa] (https://gist.github.com/Parikshit19/58c83d902d0b2ab26cc8c1a61f327029)
