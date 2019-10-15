@@ -17,3 +17,5 @@ Add an int, bool, and void function to a previous HW assignment.
 [Junhui Yang](https://gist.github.com/junhuiyang84/33c63f8f3a0f7f5c31ade638826ce68b)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/c04a9d5b121535e8c3d18734d253a70f)
+
+[Inderpreet Singh] (https://gist.github.com/Inder3428/983564edb365cb96ff75b36116ab2d0c)
