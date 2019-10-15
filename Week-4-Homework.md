@@ -14,6 +14,8 @@ Post a link to your menu assignment here!
 
 [Karen Navarro](https://gist.github.com/karennavarro19/da65a31f4c3ef6a192bdc01aef3ac11a)
 
+[Inderpreet Singh] (https://gist.github.com/Inder3428/7619b145c26b4e6e053b8cb652a60490)
+
 [Carlos Aguayza](https://gist.github.com/supersajjin/26265ce00958c33bad6093bec1cc2a64)
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/f016f433caa812b4aeb11f2d888a6db2)
