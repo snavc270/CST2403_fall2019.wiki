@@ -16,3 +16,5 @@ Grading rubric :
 1. Effort (how much time did you invest, how much progress did you make, at least 10 different "screens") 
 2. Functionality (does you code run, is it working properly) 
 3. Does it meet the requirements (did you incorporate all of the concepts we had worked on) 
+
+DUE OCT 24
