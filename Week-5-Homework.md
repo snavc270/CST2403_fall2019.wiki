@@ -38,3 +38,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Parikshit Thapa] (https://gist.github.com/Parikshit19/58c83d902d0b2ab26cc8c1a61f327029)
 
 [Inderpreet Singh] (https://gist.github.com/Inder3428/983564edb365cb96ff75b36116ab2d0c)
+
+[Carlos Aguayza](https://gist.github.com/supersajjin/8653846af58cd25e18dc8b024558d421)
