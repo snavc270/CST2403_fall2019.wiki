@@ -33,3 +33,5 @@ Post a link to your menu assignment here!
 [Samuel Hossain](https://gist.github.com/samtech36/ff18f535db4b40346bbb3dec9ffe5d7b)
 
 [Juan Estrella](https://gist.github.com/JunzyStarz/2cc5f875b10a41040c342e96d8727f4b)
+
+[Parikshit Thapa] (https://gist.github.com/Parikshit19/a9d074b81b4cf0b1600a11ae90297db7)
