@@ -31,3 +31,5 @@ Add an int, bool, and void function to a previous HW assignment.
 [Arifa Hack](https://gist.github.com/arifa21/16e07c875a379e2834c5ce0380d54712)
 
 [Parikshit Thapa](https://gist.github.com/Parikshit19/ba350953850243be8480811a817cf86a)
+
+[Frederick Tetteh](https://gist.github.com/just-kwesi/b607b69c45dec8638f70604f1412f775)
