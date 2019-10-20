@@ -7,3 +7,5 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 [Karen Navarro](https://gist.github.com/karennavarro19/e00b6c148e26b333c147a7b58fa576f6)
 
 [Joseph Feliciano](https://gist.github.com/josephfeliciano/e1a9dc1161e737393b38c7e4ac9e2283) 
+
+[Kwok Ben Mak](https://gist.github.com/kwokmak/e56a3a467fee1680939a5ef2134100d6)
