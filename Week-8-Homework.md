@@ -10,4 +10,4 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/e56a3a467fee1680939a5ef2134100d6)
 
-Xiaoqing Wu(https://gist.github.com/xiaoqing000/65b401d2bf1394add556e62eae6f4b47)
+[Xiaoqing Wu](https://gist.github.com/xiaoqing000/65b401d2bf1394add556e62eae6f4b47)
