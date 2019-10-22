@@ -14,6 +14,8 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 
 [Arifa Hack](https://gist.github.com/arifa21/9e17af344c6571d450ca9aabe6fa7618)
 
+[Juan Estrella *Junzy Starz*](https://gist.github.com/JunzyStarz/47e73c431c363b8142b56d64e071f9c5)
+
 [Samuel Hossain]
 (Exercise 7.10)
 (https://gist.github.com/samtech36/1cc23c2bfe72632e548c9bd1c685a0c4)
