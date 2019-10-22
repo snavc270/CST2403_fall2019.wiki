@@ -17,4 +17,4 @@ Grading rubric :
 2. Functionality (does you code run, is it working properly) 
 3. Does it meet the requirements (did you incorporate all of the concepts we had worked on) 
 
-DUE OCT 24
+DUE OCT 26 @ 12PM 
