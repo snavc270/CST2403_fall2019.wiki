@@ -15,3 +15,5 @@
 [Ivan Boamah](https://gist.github.com/Ivanboamah/1d6086f199ef94ca9be84db0184ad089)
 
 [Xiaoqing Wu] (https://gist.github.com/xiaoqing000/625ad0971f6c47cd903e80c559fd389a)
+
+[Juan Estrella](https://gist.github.com/JunzyStarz/09d27d782bcccaaa5c9eec2aa3fb8b56)
