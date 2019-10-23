@@ -16,7 +16,7 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 
 [Juan Estrella *Junzy Starz*](https://gist.github.com/JunzyStarz/47e73c431c363b8142b56d64e071f9c5)
 
-[Gregorio Rios] (https://gist.github.com/gregoriorios/b7288ca777d2fec11f3493ce1936e0a1)
+[Gregorio Rios](https://gist.github.com/gregoriorios/b7288ca777d2fec11f3493ce1936e0a1)
 
 [Samuel Hossain]
 (Exercise 7.10)
