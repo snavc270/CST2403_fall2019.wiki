@@ -5,3 +5,5 @@ Please post a link to your midterm assignment here!
 [Isaias Villa](https://github.com/izzy-frizzy/pokemon-quiz/blob/master/The%20pokemon%20Quiz.cpp)
 
 [Albert Peralta & Karen Navarro](https://gist.github.com/karennavarro19/50aec46c3de0715c06fbb65a5dc4b2e8)
+
+[Junhui Yang](https://gist.github.com/junhuiyang84/bb1e6ea649c47102c937349e5dc9b784)
