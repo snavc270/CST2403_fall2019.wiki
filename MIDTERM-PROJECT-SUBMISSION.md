@@ -6,7 +6,7 @@ Please post a link to your midterm assignment here!
 
 [Isaias Villa](https://github.com/izzy-frizzy/pokemon-quiz/blob/master/The%20pokemon%20Quiz.cpp)
 
-[Julio Dominguez(https://gist.github.com/ObeyJJ/48c25985d24f362a6fc9e9574a3a6d55)
+[Julio Dominguez](https://gist.github.com/ObeyJJ/48c25985d24f362a6fc9e9574a3a6d55)
 
 [Albert Peralta & Karen Navarro](https://gist.github.com/karennavarro19/50aec46c3de0715c06fbb65a5dc4b2e8)
 
