@@ -10,4 +10,7 @@ Please post a link to your midterm assignment here!
 
 [Frederick Tetteh and Steven Bachoo](https://gist.github.com/Bachoo-66/4c14f6a69835292c46ccee0e90e3ed82)
 
+[Gregorio Rios](https://gist.github.com/gregoriorios/281e8f352303a09960237866b72a9d32)
+
+
 
