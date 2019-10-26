@@ -9,3 +9,4 @@ Please post a link to your midterm assignment here!
 [Junhui Yang](https://gist.github.com/junhuiyang84/bb1e6ea649c47102c937349e5dc9b784)
 
 [Frederick Tetteh and Steven Bachoo](https://gist.github.com/Bachoo-66/4c14f6a69835292c46ccee0e90e3ed82)
+
