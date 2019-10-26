@@ -26,6 +26,6 @@ Exercise 5.37 (https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03
 
 [Xiaoqing Wu](https://gist.github.com/xiaoqing000/e5d3b1251701465324e9c66cc6d5846b)
 
-[Inderpreet Singh] (https://gist.github.com/Inder3428/19b33a02d8a7316fb58a37e49f1f065d)
+[Inderpreet Singh](https://gist.github.com/Inder3428/19b33a02d8a7316fb58a37e49f1f065d)
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/3b774010c9f399723a1881e9ee46c119)
