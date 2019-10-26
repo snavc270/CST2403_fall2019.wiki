@@ -17,3 +17,5 @@ Please post a link to your midterm assignment here!
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/cabc67cf39cdcb2065711b7b37283d8f)
 
 [Samuel Hossain](https://gist.github.com/samtech36/a702638f06bfe32d51dd241c1dbd9059)
+
+[Xiaoqing Wu] (https://gist.github.com/xiaoqing000/8d25951aed3fcbec3c8b46b3bd1f316b)
