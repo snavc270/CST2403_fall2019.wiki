@@ -1,5 +1,7 @@
 Please post a link to your midterm assignment here! 
 
+[Ivan Boamah and Suleyman Turac](https://gist.github.com/suleymanturac/8578b32a3e7cc264549ed184d3bbc2de)
+
 [Kwok Ben Mak](https://gist.github.com/kwokmak/827fad637413b5c72f42e8bff1362d16)
 
 [Isaias Villa](https://github.com/izzy-frizzy/pokemon-quiz/blob/master/The%20pokemon%20Quiz.cpp)
