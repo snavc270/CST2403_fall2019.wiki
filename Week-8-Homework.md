@@ -28,4 +28,4 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/705321e3af139072d8c1893e53eaf90b)
 
-[Inderpreet Singh] (https://gist.github.com/Inder3428/1765aa91232dbf9d7d08a688b053d831)
+[Inderpreet Singh](https://gist.github.com/Inder3428/1765aa91232dbf9d7d08a688b053d831)
