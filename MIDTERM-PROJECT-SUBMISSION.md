@@ -10,6 +10,8 @@ Please post a link to your midterm assignment here!
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/bb1e6ea649c47102c937349e5dc9b784)
 
+[Sifat Razwan](https://gist.github.com/sifatrazwan/f577b38185bba201b4bb788d3f106410)
+
 [Frederick Tetteh and Steven Bachoo](https://gist.github.com/Bachoo-66/4c14f6a69835292c46ccee0e90e3ed82)
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/281e8f352303a09960237866b72a9d32)
