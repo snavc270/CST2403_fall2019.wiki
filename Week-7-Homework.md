@@ -1,5 +1,7 @@
 ### Have a midterm project proposal, complete with sketches of what "menu" will look like + pseudocode 
 
+[Suleyman Turac](https://gist.github.com/suleymanturac/fbf017050f74fe28d0f65d7e8bc5a44b)
+
 [Steven Bachoo and Frederick Tetteh](https://gist.github.com/Bachoo-66/e88badf56a5968d40f46221150f36fdb)
 
 [Kwok Ben Mak](https://gist.github.com/kwokmak/84acd617cd01c74e1c376497c72d76ff)
