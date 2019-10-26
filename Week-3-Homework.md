@@ -49,4 +49,4 @@ Post links to your week 3 homework here!
 
 [Dalia Dominguez](https://gist.github.com/DaliaDom/d44dd24a4314f205e0c14504058372b1)
 
-[Inderpreet Singh] (https://gist.github.com/Inder3428/7619b145c26b4e6e053b8cb652a60490)
+[Inderpreet Singh](https://gist.github.com/Inder3428/7619b145c26b4e6e053b8cb652a60490)
