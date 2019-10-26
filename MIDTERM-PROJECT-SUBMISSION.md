@@ -29,3 +29,4 @@ Please post a link to your midterm assignment here!
 [Inderpreet Singh](https://gist.github.com/Inder3428/7781198bac225b45aa18a15d169c4bbf)
 
 [Juan Estrella (Junzy_Starz)](https://gist.github.com/JunzyStarz/1dd2376b1db0682c5a7ca8e1bacc26f0)
+[Carlos Aguayza](https://gist.github.com/supersajjin/d5e73926b8c3d8e53fc0c7e32553ec70)
