@@ -23,3 +23,5 @@ Please post a link to your midterm assignment here!
 [Xiaoqing Wu] (https://gist.github.com/xiaoqing000/8d25951aed3fcbec3c8b46b3bd1f316b)
 
 [Joseph Feliciano](https://gist.github.com/josephfeliciano/83a07c65509022bfdc745423178898c2)
+
+[Inderpreet Singh](https://gist.github.com/Inder3428/7781198bac225b45aa18a15d169c4bbf)
