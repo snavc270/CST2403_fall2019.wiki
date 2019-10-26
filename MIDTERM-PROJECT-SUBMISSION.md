@@ -31,3 +31,5 @@ Please post a link to your midterm assignment here!
 [Juan Estrella (Junzy_Starz)](https://gist.github.com/JunzyStarz/1dd2376b1db0682c5a7ca8e1bacc26f0)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/d5e73926b8c3d8e53fc0c7e32553ec70)
+
+[Parikshit Thapa] (https://gist.github.com/Parikshit19/4bd9973a059e99c31d87e6ca014761b6)
