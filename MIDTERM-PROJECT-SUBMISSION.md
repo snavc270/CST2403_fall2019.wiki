@@ -14,4 +14,5 @@ Please post a link to your midterm assignment here!
 
 [Arifa Hack](https://gist.github.com/arifa21/926e2b91a3d44bb1281cb69d48b15054)
 
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/cabc67cf39cdcb2065711b7b37283d8f)
 
