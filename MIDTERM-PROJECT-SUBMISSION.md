@@ -25,3 +25,5 @@ Please post a link to your midterm assignment here!
 [Joseph Feliciano](https://gist.github.com/josephfeliciano/83a07c65509022bfdc745423178898c2)
 
 [Inderpreet Singh](https://gist.github.com/Inder3428/7781198bac225b45aa18a15d169c4bbf)
+
+[Juan Estrella (Junzy_Starz)](https://gist.github.com/JunzyStarz/1dd2376b1db0682c5a7ca8e1bacc26f0)
