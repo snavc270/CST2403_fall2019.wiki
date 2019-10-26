@@ -12,5 +12,6 @@ Please post a link to your midterm assignment here!
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/281e8f352303a09960237866b72a9d32)
 
+[Arifa Hack](https://gist.github.com/arifa21/926e2b91a3d44bb1281cb69d48b15054)
 
 
