@@ -14,7 +14,7 @@ Please post a link to your midterm assignment here!
 
 [Sifat Razwan](https://gist.github.com/sifatrazwan/f577b38185bba201b4bb788d3f106410)
 
-[Frederick Tetteh and Steven Bachoo](https://gist.github.com/Bachoo-66/4c14f6a69835292c46ccee0e90e3ed82)
+[Frederick Tetteh and Steven Bachoo](https://gist.github.com/Bachoo-66/4c14f6a69835292c46ccee0e90e3ed82)(https://gist.github.com/just-kwesi/18351e86f8cdc91c98545b5c1cb34724)
 
 [Dalia Dominguez] (https://gist.github.com/DaliaDom/f0d058ab0f47c8a211e70f90a1ab2565)
 
