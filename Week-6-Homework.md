@@ -20,6 +20,8 @@ Add an int, bool, and void function to a previous HW assignment.
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/33c63f8f3a0f7f5c31ade638826ce68b)
 
+[Ivan Boamah] (https://gist.github.com/Ivanboamah/c93e0a6f32f37827f187d0ddedd6a7f6)
+
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/c04a9d5b121535e8c3d18734d253a70f)
 
 [Inderpreet Singh](https://gist.github.com/Inder3428/9a5da72d5ab641458270950ab16d8716)
