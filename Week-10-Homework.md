@@ -5,3 +5,6 @@ Exercise 7.15, 7.16, & 7.21
 [Steven Bachoo](https://gist.github.com/Bachoo-66/cb9e8d570a8784e719b3d957af126d80)
 
 [Karen Navarro](https://gist.github.com/karennavarro19/d2b24554bd0cadc080a353a29e054cc7)
+
+[Joseph Feliciano](https://gist.github.com/josephfeliciano/2567e757f8b2c4b208122743dfb77948)
+
