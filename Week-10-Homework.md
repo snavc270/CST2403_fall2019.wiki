@@ -8,3 +8,5 @@ Exercise 7.15, 7.16, & 7.21
 
 [Joseph Feliciano](https://gist.github.com/josephfeliciano/2567e757f8b2c4b208122743dfb77948)
 
+[Kwok Ben MAk](https://gist.github.com/kwokmak/2934f12f274d9edb4f393635be14e1d3)
+
