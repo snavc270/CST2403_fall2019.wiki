@@ -32,4 +32,4 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 
 [Jeevanie Liliah] (https://gist.github.com/Jeevanie/2c35d901d409bc4eda205c0f7c645f4a)
 
-[Ivan Boamah] (https://gist.github.com/Ivanboamah/3251d0304f25087eadfef4c97290e311)
+[Ivan Boamah](https://gist.github.com/Ivanboamah/3251d0304f25087eadfef4c97290e311)
