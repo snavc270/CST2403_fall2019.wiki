@@ -10,3 +10,5 @@ Exercise 7.15, 7.16, & 7.21
 
 [Kwok Ben MAk](https://gist.github.com/kwokmak/2934f12f274d9edb4f393635be14e1d3)
 
+[Arifa Hack](https://gist.github.com/arifa21/6639fa70782b00d15097e6a74065a193)
+
