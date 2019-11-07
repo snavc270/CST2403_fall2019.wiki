@@ -12,3 +12,5 @@ Exercise 7.15, 7.16, & 7.21
 
 [Arifa Hack](https://gist.github.com/arifa21/6639fa70782b00d15097e6a74065a193)
 
+[Isaias Villa](https://gist.github.com/izzy-frizzy/256cd272cb44c1e55bb34f0711eb928a)
+
