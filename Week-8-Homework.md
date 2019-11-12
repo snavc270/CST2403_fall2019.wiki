@@ -36,4 +36,4 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 
 [Parikshit Thapa] (https://gist.github.com/Parikshit19/f19391a8c27a622d8840cf9062dfce69)
 
-[junhui Yang] (https://gist.github.com/junhuiyang84/1aa365c0fbe1670fd35aaa327de0eb76)
+[junhui Yang](https://gist.github.com/junhuiyang84/1aa365c0fbe1670fd35aaa327de0eb76)
