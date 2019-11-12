@@ -14,3 +14,5 @@ Exercise 7.15, 7.16, & 7.21
 
 [Isaias Villa](https://gist.github.com/izzy-frizzy/256cd272cb44c1e55bb34f0711eb928a)
 
+[Juan Estrella](https://gist.github.com/JunzyStarz/ee4773634bb76b484c4dfebfc8aaa39a)
+
