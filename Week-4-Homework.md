@@ -14,7 +14,7 @@ Post a link to your menu assignment here!
 
 [Karen Navarro](https://gist.github.com/karennavarro19/da65a31f4c3ef6a192bdc01aef3ac11a)
 
-[Inderpreet Singh] (https://gist.github.com/Inder3428/7619b145c26b4e6e053b8cb652a60490)
+[Inderpreet Singh](https://gist.github.com/Inder3428/7619b145c26b4e6e053b8cb652a60490)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/26265ce00958c33bad6093bec1cc2a64)
 
@@ -34,6 +34,6 @@ Post a link to your menu assignment here!
 
 [Juan Estrella](https://gist.github.com/JunzyStarz/2cc5f875b10a41040c342e96d8727f4b)
 
-[Parikshit Thapa] (https://gist.github.com/Parikshit19/a9d074b81b4cf0b1600a11ae90297db7)
+[Parikshit Thapa](https://gist.github.com/Parikshit19/a9d074b81b4cf0b1600a11ae90297db7)
 
-[Julio Dominguez] (https://gist.github.com/ObeyJJ/5e3028a37dd71816656a4bec099cf1a3)
+[Julio Dominguez](https://gist.github.com/ObeyJJ/5e3028a37dd71816656a4bec099cf1a3)
