@@ -5,3 +5,5 @@ Part 1: Exercise 7.32 & 7.35
 [Gregorio Rios](https://gist.github.com/gregoriorios/fd462f0eab9e32858795d1f38f8133a3)
 
 [Steven Bachoo](https://gist.github.com/Bachoo-66/02a356e00d95f01c9acf3d3f929fb1bb)
+
+[Karen Navarro](https://gist.github.com/karennavarro19/5e93d0d36ea40e811d2d7b14814df169)
