@@ -3,3 +3,5 @@ Part 1: Exercise 7.32 & 7.35
 [Joseph Feliciano](https://gist.github.com/josephfeliciano/601536c8dcfb08be66b082631007d7c4)
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/fd462f0eab9e32858795d1f38f8133a3)
+
+[Steven Bachoo](https://gist.github.com/Bachoo-66/02a356e00d95f01c9acf3d3f929fb1bb)
