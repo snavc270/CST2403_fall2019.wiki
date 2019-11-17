@@ -20,4 +20,4 @@ Exercise 7.15, 7.16, & 7.21
 
 [Samuel Hossain](https://gist.github.com/samtech36/bebb74be2c39ab23ca30e7975f77be30)
 
-[Parikshit Thapa] (https://gist.github.com/Parikshit19/255f388a8cb3390e8a0ad8e6670486ae)
+[Parikshit Thapa](https://gist.github.com/Parikshit19/255f388a8cb3390e8a0ad8e6670486ae)
