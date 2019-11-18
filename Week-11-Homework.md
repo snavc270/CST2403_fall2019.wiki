@@ -9,3 +9,5 @@ Part 1: Exercise 7.32 & 7.35
 [Karen Navarro](https://gist.github.com/karennavarro19/5e93d0d36ea40e811d2d7b14814df169)
 
 [Arifa Hack](https://gist.github.com/arifa21/a759444753b6e4c70df9817491508164)
+
+[Samuel Hossain](https://gist.github.com/samtech36/d7a2b235164e4bc25bed84585e786743)
