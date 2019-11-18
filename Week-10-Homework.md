@@ -23,3 +23,5 @@ Exercise 7.15, 7.16, & 7.21
 [Parikshit Thapa](https://gist.github.com/Parikshit19/255f388a8cb3390e8a0ad8e6670486ae)
 
 [junhui Yang](https://gist.github.com/junhuiyang84/4e8b29f78fa98546ef04160d31be76e2)
+
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/612d25371c9ecfd55f7338fd202902f9)
