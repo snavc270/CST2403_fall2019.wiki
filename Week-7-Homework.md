@@ -16,6 +16,8 @@
 
 [Isaias Villa](https://docs.google.com/document/d/1KHZYbAAQWXQMzDupyx442yjql96Scwdo40-GpH_sqc0/edit)
 
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/7fe2e1d8fad4355c4a330ff65d593dd1)
+
 [Ivan Boamah](https://gist.github.com/Ivanboamah/1d6086f199ef94ca9be84db0184ad089)
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/95e7adee92e6b980eb223449a5ef6029)
@@ -27,4 +29,3 @@
 [Joseph Feliciano] (https://gist.github.com/josephfeliciano/83a07c65509022bfdc745423178898c2/edit)
 
 [Parikshit Thapa] (https://gist.github.com/Parikshit19/080e5877e0acac739de6f4e3df8b7306)
-
