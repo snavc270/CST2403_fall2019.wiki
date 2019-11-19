@@ -15,3 +15,5 @@ Part 1: Exercise 7.32 & 7.35
 [Juan Estrella](https://gist.github.com/JunzyStarz/c375348a4b36153c123dc58f71c1ef70)
 
 [Isaias Villa](https://gist.github.com/izzy-frizzy/5c795ca33a08a28f9cab88d74b5e808a)
+
+[Kwok Ben Mak](https://gist.github.com/kwokmak/adab212e13bd1472ca2067689e92d5dc)
