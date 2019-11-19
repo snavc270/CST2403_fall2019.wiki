@@ -11,3 +11,5 @@ Part 1: Exercise 7.32 & 7.35
 [Arifa Hack](https://gist.github.com/arifa21/a759444753b6e4c70df9817491508164)
 
 [Samuel Hossain](https://gist.github.com/samtech36/d7a2b235164e4bc25bed84585e786743)
+
+[Juan Estrella](https://gist.github.com/JunzyStarz/c375348a4b36153c123dc58f71c1ef70)
