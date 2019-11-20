@@ -27,3 +27,5 @@ Exercise 7.15, 7.16, & 7.21
 [junhui Yang](https://gist.github.com/junhuiyang84/4e8b29f78fa98546ef04160d31be76e2)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/2fd8f75e77e09f59ce1f7c13402d99cb)
+
+[Indrpreet Singh](https://gist.github.com/Inder3428/822dfaebecc4bac117daef6ba42eb2ef)
