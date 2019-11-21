@@ -39,3 +39,5 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 [junhui Yang](https://gist.github.com/junhuiyang84/1aa365c0fbe1670fd35aaa327de0eb76)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/8832eb1cd19d02edee36d6e910cf2cfe)
+
+[Frederick Tetteh](https://gist.github.com/just-kwesi/812d877ef64213ae8f8950a251c7f0d1)
