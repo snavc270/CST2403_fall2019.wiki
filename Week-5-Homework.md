@@ -41,4 +41,6 @@ Create a text adventure using whatever combination of logic tools we have gone t
 
 [Inderpreet Singh](https://gist.github.com/Inder3428/ac664916d31c16cec59df4789269a0fa)
 
+[Julio Dominguez](https://gist.github.com/ObeyJJ/78c5f578f06e773a6172755348c20906)
+
 [Carlos Aguayza](https://gist.github.com/supersajjin/8653846af58cd25e18dc8b024558d421)
