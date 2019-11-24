@@ -30,4 +30,4 @@ Exercise 7.15, 7.16, & 7.21
 
 [Indrpreet Singh](https://gist.github.com/Inder3428/822dfaebecc4bac117daef6ba42eb2ef)
 
-[Xiaoqing Wu] (https://gist.github.com/xiaoqing000/4f9e752ea4abe10f50e8da10f8508f9f)
+[Xiaoqing Wu](https://gist.github.com/xiaoqing000/4f9e752ea4abe10f50e8da10f8508f9f)
