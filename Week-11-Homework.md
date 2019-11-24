@@ -20,4 +20,4 @@ Part 1: Exercise 7.32 & 7.35
 
 [Inderpreet Singh](https://gist.github.com/Inder3428/96194e401a88ce94314309a2cb0f25f4)
 
-[Xiaoqing Wu] (https://gist.github.com/xiaoqing000/e894d8aef66687bd11bd4ba44c4acce7.)
+[Xiaoqing Wu](https://gist.github.com/xiaoqing000/e894d8aef66687bd11bd4ba44c4acce7)
