@@ -3,3 +3,5 @@ Problems 8.9, 8.10 & 8.12
 [Steven Bachoo](https://gist.github.com/Bachoo-66/ae3df78e7c0336cada7bec7ddc6ffe66)
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/c07f1286ed0ec3113a1532e882848966)
+
+[Xiaoqing Wu](https://gist.github.com/xiaoqing000/cf7becabe656a0a6633d03c9388f675c)
