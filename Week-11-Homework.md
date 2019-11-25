@@ -25,3 +25,5 @@ Part 1: Exercise 7.32 & 7.35
 [Xiaoqing Wu](https://gist.github.com/xiaoqing000/e894d8aef66687bd11bd4ba44c4acce7)
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/d689b1d588caf5bc23f8c6e3c90d2517)
+
+[Ivan Boamah](https://gist.github.com/Ivanboamah/d0c28783de0ee6538a8229fac7a18d81)
