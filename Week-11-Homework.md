@@ -16,6 +16,8 @@ Part 1: Exercise 7.32 & 7.35
 
 [Isaias Villa](https://gist.github.com/izzy-frizzy/5c795ca33a08a28f9cab88d74b5e808a)
 
+[Parikshi Thapa](https://gist.github.com/Parikshit19/9980230a42820d4f1bf644a18a0b7e60)
+
 [Kwok Ben Mak](https://gist.github.com/kwokmak/adab212e13bd1472ca2067689e92d5dc)
 
 [Inderpreet Singh](https://gist.github.com/Inder3428/96194e401a88ce94314309a2cb0f25f4)
