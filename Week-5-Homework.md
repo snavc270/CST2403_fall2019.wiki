@@ -44,3 +44,5 @@ Create a text adventure using whatever combination of logic tools we have gone t
 [Julio Dominguez](https://gist.github.com/ObeyJJ/78c5f578f06e773a6172755348c20906)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/8653846af58cd25e18dc8b024558d421)
+
+[Dalia Dominguez](https://gist.github.com/DaliaDom/1b1818c917abaaee8722fc9931419574)
