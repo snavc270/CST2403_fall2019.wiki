@@ -5,3 +5,5 @@ Problems 8.9, 8.10 & 8.12
 [Gregorio Rios](https://gist.github.com/gregoriorios/c07f1286ed0ec3113a1532e882848966)
 
 [Xiaoqing Wu](https://gist.github.com/xiaoqing000/cf7becabe656a0a6633d03c9388f675c)
+
+[Karen Navarro](https://gist.github.com/karennavarro19/4608b49c21ad45054607b5a1bcee263b)
