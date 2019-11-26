@@ -41,3 +41,5 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/8832eb1cd19d02edee36d6e910cf2cfe)
 
 [Frederick Tetteh](https://gist.github.com/just-kwesi/812d877ef64213ae8f8950a251c7f0d1)
+
+[Dalia Dominguez](https://gist.github.com/DaliaDom/d2a8dd67c65646c64521fd002be17aba)
