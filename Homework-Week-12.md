@@ -7,3 +7,5 @@ Problems 8.9, 8.10 & 8.12
 [Xiaoqing Wu](https://gist.github.com/xiaoqing000/cf7becabe656a0a6633d03c9388f675c)
 
 [Karen Navarro](https://gist.github.com/karennavarro19/4608b49c21ad45054607b5a1bcee263b)
+
+[Juan ESTRELLA JUNZY WUNZY](https://gist.github.com/JunzyStarz/ea4d058d14c88dbbf69270e0ebbc9010)
