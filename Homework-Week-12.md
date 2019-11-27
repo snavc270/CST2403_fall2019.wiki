@@ -10,6 +10,8 @@ Problems 8.9, 8.10 & 8.12
 
 [Juan ESTRELLA JUNZY WUNZY](https://gist.github.com/JunzyStarz/ea4d058d14c88dbbf69270e0ebbc9010)
 
+[Sifat Razwan](https://gist.github.com/sifatrazwan/4b24024b492d7ee2ffd251efcc424936)
+
 [Kwok Ben Mak](https://gist.github.com/kwokmak/b4008855d9125e2f888c663dc1dd8395)
 
 [Samuel Hossain](https://gist.github.com/samtech36/9c6544221e34c6c06ae7f3e7472e7e71)
