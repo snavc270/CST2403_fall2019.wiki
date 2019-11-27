@@ -18,6 +18,9 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 
 [Gregorio Rios](https://gist.github.com/gregoriorios/b7288ca777d2fec11f3493ce1936e0a1)
 
+[Sifat Razwan]
+(https://gist.github.com/sifatrazwan/8460e20a182e7c4059b2e687033f1759)
+
 [Samuel Hossain]
 (Exercise 7.10)
 (https://gist.github.com/samtech36/1cc23c2bfe72632e548c9bd1c685a0c4)
