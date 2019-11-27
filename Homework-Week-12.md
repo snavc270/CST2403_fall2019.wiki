@@ -15,3 +15,5 @@ Problems 8.9, 8.10 & 8.12
 [Samuel Hossain](https://gist.github.com/samtech36/9c6544221e34c6c06ae7f3e7472e7e71)
 
 [Parikshit Thapa](https://gist.github.com/Parikshit19/339d8c3ee36136d0a04f26e9e2a64c74)
+
+[Junhui Yang](https://gist.github.com/junhuiyang84/9664b9b8b31c6d87e93f2e34cbdf1060)
