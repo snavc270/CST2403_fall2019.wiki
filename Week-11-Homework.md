@@ -28,4 +28,7 @@ Part 1: Exercise 7.32 & 7.35
 
 [Ivan Boamah](https://gist.github.com/Ivanboamah/d0c28783de0ee6538a8229fac7a18d81)
 
+[Sifat Razwan] 
+(https://gist.github.com/sifatrazwan/4710930ccdfec0e835b5e0185d66a679)
+
 [Dalia Dominguez](https://gist.github.com/DaliaDom/0c5cb0db4b3dbd7e87fec7dc67da0c91)
