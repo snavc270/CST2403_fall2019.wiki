@@ -19,3 +19,5 @@ Problems 8.9, 8.10 & 8.12
 [Parikshit Thapa](https://gist.github.com/Parikshit19/339d8c3ee36136d0a04f26e9e2a64c74)
 
 [Junhui Yang](https://gist.github.com/junhuiyang84/9664b9b8b31c6d87e93f2e34cbdf1060)
+
+[Arifa Hack](https://gist.github.com/arifa21/2b3baa22fffe0e72960a3c9ad263b109)
