@@ -23,3 +23,5 @@ Problems 8.9, 8.10 & 8.12
 [Arifa Hack](https://gist.github.com/arifa21/2b3baa22fffe0e72960a3c9ad263b109)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/05280560bdf4035690696e473d4cdc13)
+
+[Isaias Villa](https://gist.github.com/izzy-frizzy/65594a961ec1da31fbbe65f7174fec80)
