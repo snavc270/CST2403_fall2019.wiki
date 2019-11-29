@@ -48,4 +48,5 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 [Dalia Dominguez](https://gist.github.com/DaliaDom/d2a8dd67c65646c64521fd002be17aba)
 
 [Julio Dominguez](https://gist.github.com/ObeyJJ/b0863012a895001298d4d8555bebe6ce)
+
 [Isaias Villa](https://gist.github.com/izzy-frizzy/4d2c0060cf91a12bd2d417251ed733aa)
