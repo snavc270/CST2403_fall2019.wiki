@@ -34,3 +34,5 @@ Part 1: Exercise 7.32 & 7.35
 [Dalia Dominguez](https://gist.github.com/DaliaDom/0c5cb0db4b3dbd7e87fec7dc67da0c91)
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/2e8e36746e2856632e9055fc02f111b9)
+
+[Suleyman Turac](https://gist.github.com/suleymanturac/271ff9e934d18c2ea4736f932dd8d169)
