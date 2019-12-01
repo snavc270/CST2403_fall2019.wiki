@@ -25,3 +25,5 @@ Problems 8.9, 8.10 & 8.12
 [Carlos Aguayza](https://gist.github.com/supersajjin/05280560bdf4035690696e473d4cdc13)
 
 [Isaias Villa](https://gist.github.com/izzy-frizzy/65594a961ec1da31fbbe65f7174fec80)
+
+[Frederick Tetteh](https://gist.github.com/just-kwesi/39579b7b727587dc5f045014b53ba9a5)
