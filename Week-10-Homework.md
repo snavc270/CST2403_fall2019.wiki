@@ -40,3 +40,5 @@ Exercise 7.15, 7.16, & 7.21
 [Dalia Dominguez](https://gist.github.com/DaliaDom/8ca841bb5662aa2ea103919e6a94d172)
 
 [Suleyman Turac](https://gist.github.com/suleymanturac/40d2a4e0cdc066676606ced377bd17f7)
+
+[Frederick Tetteh](https://gist.github.com/just-kwesi/13578493a00774aa3e3538b3f3949a3f)
