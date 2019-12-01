@@ -36,3 +36,5 @@ Part 1: Exercise 7.32 & 7.35
 [Carlos Aguayza](https://gist.github.com/supersajjin/2e8e36746e2856632e9055fc02f111b9)
 
 [Suleyman Turac](https://gist.github.com/suleymanturac/271ff9e934d18c2ea4736f932dd8d169)
+
+[Frederick Tetteh](https://gist.github.com/just-kwesi/a2d90235fbaedcfacca1266cf621e3e3)
