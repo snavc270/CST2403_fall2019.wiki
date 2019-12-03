@@ -50,3 +50,5 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 [Julio Dominguez](https://gist.github.com/ObeyJJ/b0863012a895001298d4d8555bebe6ce)
 
 [Isaias Villa](https://gist.github.com/izzy-frizzy/4d2c0060cf91a12bd2d417251ed733aa)
+
+[Horansh Saluja](https://gist.github.com/horanshsaluja/97582f032103785926b7582207d7edb0)
