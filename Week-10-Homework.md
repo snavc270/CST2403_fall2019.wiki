@@ -33,7 +33,7 @@ Exercise 7.15, 7.16, & 7.21
 
 [Carlos Aguayza](https://gist.github.com/supersajjin/2fd8f75e77e09f59ce1f7c13402d99cb)
 
-[Indrpreet Singh](https://gist.github.com/Inder3428/822dfaebecc4bac117daef6ba42eb2ef)
+[Inderpreet Singh](https://gist.github.com/Inder3428/822dfaebecc4bac117daef6ba42eb2ef)
 
 [Xiaoqing Wu](https://gist.github.com/xiaoqing000/4f9e752ea4abe10f50e8da10f8508f9f)
 
