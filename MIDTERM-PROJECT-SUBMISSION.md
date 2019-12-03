@@ -39,3 +39,5 @@ Please post a link to your midterm assignment here!
 [Parikshit Thapa] (https://gist.github.com/Parikshit19/4bd9973a059e99c31d87e6ca014761b6)
 
 [Jeevanie Liliah] (https://gist.github.com/Jeevanie/f528d26d73cbceee2e76f0ffad7422bd)
+
+[Horansh Saluja](https://gist.github.com/horanshsaluja/8c074aa7aadc1bd9409fa37cf9595d2e)
