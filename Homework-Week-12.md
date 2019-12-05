@@ -31,3 +31,5 @@ Problems 8.9, 8.10 & 8.12
 [Jeevanie Liliah] (https://gist.github.com/Jeevanie/c4e2a98b11adeaa77c598419ef249706)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/45a4382a9c0090bb4f937559e984b6ba)
+
+[Julio Dominguez](https://gist.github.com/ObeyJJ/738bb7b3bf9117d1f69d12c707dd49f9)
