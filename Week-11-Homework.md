@@ -40,3 +40,5 @@ Part 1: Exercise 7.32 & 7.35
 [Frederick Tetteh](https://gist.github.com/just-kwesi/a2d90235fbaedcfacca1266cf621e3e3)
 
 [Jeevanie Liliah] (https://gist.github.com/Jeevanie/58adfec61f0efcdee6aacf16d63fa397)
+
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/365bfb39d4fe5a67c3635ffb709ad93e)
