@@ -29,3 +29,5 @@ Problems 8.9, 8.10 & 8.12
 [Frederick Tetteh](https://gist.github.com/just-kwesi/39579b7b727587dc5f045014b53ba9a5)
 
 [Jeevanie Liliah] (https://gist.github.com/Jeevanie/c4e2a98b11adeaa77c598419ef249706)
+
+[Kael Krummenauer](https://gist.github.com/Kaelkrum/45a4382a9c0090bb4f937559e984b6ba)
