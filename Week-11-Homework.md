@@ -42,3 +42,5 @@ Part 1: Exercise 7.32 & 7.35
 [Jeevanie Liliah] (https://gist.github.com/Jeevanie/58adfec61f0efcdee6aacf16d63fa397)
 
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/365bfb39d4fe5a67c3635ffb709ad93e)
+
+[Julio Dominguez](https://gist.github.com/ObeyJJ/6b71e52e16d9b7fd2f4f44800bdceda1)
