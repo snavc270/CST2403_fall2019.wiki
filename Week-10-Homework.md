@@ -3,6 +3,8 @@ Exercise 7.15, 7.16, & 7.21
 [Sifat Razwan]
 (https://gist.github.com/sifatrazwan/99b2eaa333935e8cfd8741ccdf1653ea)
 
+[Julio Dominguez](https://gist.github.com/ObeyJJ/3f91ac95bf684ecd5a3a570d3d0edb62)
+
 [Gregorio Rios](https://gist.github.com/gregoriorios/a5ffc6016bfa6a3a31f928115907aff4)
 
 [Steven Bachoo](https://gist.github.com/Bachoo-66/cb9e8d570a8784e719b3d957af126d80)
