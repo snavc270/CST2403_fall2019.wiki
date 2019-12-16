@@ -33,3 +33,5 @@ Problems 8.9, 8.10 & 8.12
 [Kael Krummenauer](https://gist.github.com/Kaelkrum/45a4382a9c0090bb4f937559e984b6ba)
 
 [Julio Dominguez](https://gist.github.com/ObeyJJ/738bb7b3bf9117d1f69d12c707dd49f9)
+
+[Inderpreet Singh](https://gist.github.com/Inder3428/1bfd6e92ec0251859bbe38c28ac2793b)
