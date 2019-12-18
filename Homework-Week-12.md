@@ -35,3 +35,5 @@ Problems 8.9, 8.10 & 8.12
 [Julio Dominguez](https://gist.github.com/ObeyJJ/738bb7b3bf9117d1f69d12c707dd49f9)
 
 [Inderpreet Singh](https://gist.github.com/Inder3428/1bfd6e92ec0251859bbe38c28ac2793b)
+
+[Albert Peralta](https://gist.github.com/albertscool/39901c237d2751c88c9184ab34f55a34)
