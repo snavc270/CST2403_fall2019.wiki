@@ -47,4 +47,4 @@ Create a text adventure using whatever combination of logic tools we have gone t
 
 [Dalia Dominguez](https://gist.github.com/DaliaDom/1b1818c917abaaee8722fc9931419574)
 
-[Albert Peralta] (https://gist.github.com/albertscool/218bd2c0096a825dc722fdc7a63dec3c)
+[Albert Peralta](https://gist.github.com/albertscool/218bd2c0096a825dc722fdc7a63dec3c)
