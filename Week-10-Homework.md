@@ -46,3 +46,5 @@ Exercise 7.15, 7.16, & 7.21
 [Frederick Tetteh](https://gist.github.com/just-kwesi/13578493a00774aa3e3538b3f3949a3f)
 
 [Albert Peralta](https://gist.github.com/albertscool/d28893eab743045468af2d6152fa443c)
+
+[Horansh Saluja](https://gist.github.com/horanshsaluja/f26ec60a68b22135a7191b982390466f)
