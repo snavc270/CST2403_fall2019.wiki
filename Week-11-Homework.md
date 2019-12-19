@@ -45,4 +45,6 @@ Part 1: Exercise 7.32 & 7.35
 
 [Julio Dominguez](https://gist.github.com/ObeyJJ/6b71e52e16d9b7fd2f4f44800bdceda1)
 
+[Horansh Saluja](https://gist.github.com/horanshsaluja/9a90510e7321bdf215cfac8302b545b3)
+
 [Albert Peralta](https://gist.github.com/albertscool/ea2a932fb8378887ffcf1fb04f2eaeaa)
