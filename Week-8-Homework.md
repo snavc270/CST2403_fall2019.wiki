@@ -54,3 +54,5 @@ Exercises 7.10, 7.11, & 7.13 in your textbook
 [Horansh Saluja](https://gist.github.com/horanshsaluja/97582f032103785926b7582207d7edb0)
 
 [Albert Peralta](https://gist.github.com/albertscool/175376761e22a47de344edb0ff471478)
+
+[Suleyman Turac](https://gist.github.com/suleymanturac/b74e70a8af71996a3ce7bae5fec254e2)
