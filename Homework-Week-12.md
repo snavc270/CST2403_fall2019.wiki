@@ -39,3 +39,5 @@ Problems 8.9, 8.10 & 8.12
 [Albert Peralta](https://gist.github.com/albertscool/39901c237d2751c88c9184ab34f55a34)
 
 [Horansh Saluja](https://gist.github.com/horanshsaluja/28e9de4fa9cd1cdfd264cee78225654b)
+
+[Suleyman Turac](https://gist.github.com/suleymanturac/9248590c0be348fab0eb5a329dd1bc17)
