@@ -41,3 +41,5 @@ Exercise 5.37 (https://gist.github.com/samtech36/787a201321ce823abd1c9f76dec5f03
 [Julio Dominguez](https://gist.github.com/ObeyJJ/1ed33082a3121fd8767864fdb6b5a149)
 
 [Albert Peralta](https://gist.github.com/albertscool/99271e1f48bf91e4b2f849c3126fb149)
+
+[Suleyman Turac](https://gist.github.com/suleymanturac/a94d765f7081d20900e22e55149ede1e)
